@@ -187,3 +187,6 @@ html, body { margin: 0; height: 100%; background: #05070a; overflow: hidden; -we
 .rn-levels { padding: 16px 18px 20px; text-align: center; }
 .rn-levels h3 { margin: 0 0 6px; font-size: 26px; letter-spacing: 3px; color: #ffd84a; -webkit-text-stroke: 1px #7a3d00; }
 .rn-levels .hwui-btn { position: static; display: block; width: 100%; margin-top: 12px; font-size: 24px; padding: 14px 6px; white-space: nowrap; }
+.rn-levels .hwui-btn small { font-size: 14px; opacity: .9; }
+.rn-levels .rn-locked { margin-top: 12px; padding: 12px 6px; border-radius: 14px; background: rgba(0,0,0,.35); border: 2px dashed rgba(255,255,255,.25); font-size: 22px; color: rgba(255,255,255,.6); white-space: nowrap; }
+.rn-levels .rn-locked small { display: block; margin-top: 4px; font-size: 14px; color: #ffd84a; white-space: normal; }
