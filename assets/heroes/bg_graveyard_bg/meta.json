@@ -1,0 +1,1 @@
+{"skel":"hero.skel","atlas":"hero.atlas","skin":"default","scale":1,"hide":[],"skins":["default"],"animations":[{"name":"IDLE","duration":4}],"events":[],"size":{"w":1329,"h":178},"kb":21,"spine":"4.1.20","pack":"hero.hwsk"}
