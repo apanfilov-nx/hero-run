@@ -82,12 +82,12 @@ html, body { margin: 0; height: 100%; background: #05070a; overflow: hidden; -we
 .rn-total b { color: #ffd84a; }
 .rn-results .hwui-btn { position: static; margin-top: 24px; width: 100%; font-size: 40px; }
 
-/* Faint hint buttons in the bottom corners: show which half jumps and which dashes; never take touches. */
+/* Faint hint buttons in the lower third: show which half jumps and which dashes; never take touches. */
 .hwui .rn-btn { position: absolute; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center;
-  background: rgba(255,255,255,.08); border: 3px solid rgba(255,230,190,.35); pointer-events: none; opacity: .65;
+  background: rgba(40,10,5,.28); border: 4px solid rgba(255,230,190,.55); pointer-events: none; opacity: .75;
   transition: opacity .15s, transform .15s, background .15s; }
-.hwui .rn-btn b { font-size: 40px; line-height: 1; color: #fff; text-shadow: 0 2px 0 rgba(0,0,0,.6); }
-.hwui .rn-btn span { font-size: 17px; letter-spacing: 1px; color: #ffe9c0; text-shadow: 0 2px 0 rgba(0,0,0,.6); }
+.hwui .rn-btn b { font-size: 50px; line-height: 1; color: #fff; text-shadow: 0 2px 0 rgba(0,0,0,.6); }
+.hwui .rn-btn span { font-size: 20px; letter-spacing: 1px; color: #ffe9c0; text-shadow: 0 2px 0 rgba(0,0,0,.6); }
 .hwui .rn-btn.lit { opacity: 1; transform: scale(1.08); background: rgba(255,190,80,.35); border-color: #ffd84a; }
 
 /* "Turn your phone" screen for a landscape game held upright. */
