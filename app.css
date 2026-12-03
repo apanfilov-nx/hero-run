@@ -121,7 +121,8 @@ html, body { margin: 0; height: 100%; background: #05070a; overflow: hidden; -we
 .rn-total { font-size: 34px; }
 .rn-results .hwui-btn.rn-extra { margin-top: 14px; font-size: 28px; padding: 12px; }
 .rn-results .hwui-btn.rn-again { display: inline-block; width: 63%; margin-top: 12px; font-size: 34px; padding: 14px 8px; vertical-align: middle; }
-.rn-results .hwui-btn.rn-howto { display: inline-block; width: 34%; margin: 12px 0 0 3%; font-size: 20px; padding: 18px 6px; vertical-align: middle; }
+.rn-results .hwui-btn.rn-shop { display: inline-block; width: 34%; margin: 12px 0 0 3%; font-size: 24px; padding: 17px 6px; vertical-align: middle; }
+.rn-results .hwui-btn.rn-howto { display: inline-block; width: 48%; margin: 10px 0 0; font-size: 15px; padding: 7px 6px; opacity: .85; vertical-align: middle; }
 
 /* Screen halves (hints.js): lit at a tutorial prompt, labelled once, a faint edge flash on a press. No touches. */
 .hwui .rn-halves { position: absolute; display: flex; pointer-events: none;
@@ -184,7 +185,7 @@ html, body { margin: 0; height: 100%; background: #05070a; overflow: hidden; -we
 .rn-tune-out[hidden] { display: none; }
 
 /* Start over (wipe) at the bottom of the results panel: small, asks twice. */
-.rn-results .hwui-btn.rn-wipe { display: block; width: 46%; margin: 12px auto 0; font-size: 15px; padding: 7px 6px; opacity: .8; }
+.rn-results .hwui-btn.rn-wipe { display: inline-block; width: 48%; margin: 10px 0 0 4%; font-size: 15px; padding: 7px 6px; opacity: .8; vertical-align: middle; }
 .rn-results .hwui-btn.rn-wipe.red { background: #b3261e; border-color: #ffb4a8; color: #fff; opacity: 1; }
 
 /* Missions: the list at the start of an attempt, the "mission complete" line, the panel beside the results. */
@@ -212,3 +213,21 @@ html, body { margin: 0; height: 100%; background: #05070a; overflow: hidden; -we
 .rn-mgot { margin-top: 10px; padding: 2px 10px 6px; border-radius: 12px; background: rgba(125,255,106,.1); border: 1px solid rgba(125,255,106,.35); }
 .rn-mgot .rn-mrow:last-of-type { border-bottom: 0; }
 .rn-mup { text-align: center; font-size: 20px; font-weight: 800; color: #ffd84a; padding: 4px 0 2px; white-space: pre; }
+
+/* The shop of heroes: five cards over the results screen. */
+.rn-shop-panel { padding: 16px 20px 14px; text-align: center; }
+.rn-shop-panel h2 { margin: 0 0 10px; font-size: 40px; color: #ffd84a; -webkit-text-stroke: 2px #7a3d00; }
+.rn-shop-panel .rn-wallet { position: absolute; left: 24px; top: 20px; font-size: 28px; font-weight: 800; }
+.rn-shop-panel .hwui-btn.rn-close { position: absolute; right: 16px; top: 14px; font-size: 24px; padding: 6px 16px; }
+.rn-shop-panel p { margin: 10px 0 0; font-size: 16px; opacity: .7; }
+.rn-cards { display: flex; gap: 12px; }
+.rn-card { flex: 1; display: flex; flex-direction: column; padding: 12px 10px 12px; border-radius: 16px; background: rgba(0,0,0,.3); border: 2px solid rgba(255,255,255,.18); min-height: 400px; }
+.rn-card.on { border-color: #7dff6a; background: rgba(125,255,106,.1); }
+.rn-card.locked { background: rgba(0,0,0,.45); }
+.rn-card b { font-size: 30px; color: #fff; }
+.rn-card small { font-size: 16px; letter-spacing: 2px; text-transform: uppercase; color: #ffb347; }
+.rn-card ul { flex: 1; margin: 12px 0; padding: 0 0 0 20px; text-align: left; font-size: 18px; line-height: 1.3; }
+.rn-card li { margin-bottom: 8px; }
+.rn-card .hwui-btn { position: static; width: 100%; font-size: 22px; padding: 12px 4px; }
+.rn-card .hwui-btn[disabled] { opacity: .45; }
+.rn-card .hwui-btn.green[disabled] { opacity: 1; }
