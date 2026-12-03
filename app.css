@@ -135,3 +135,8 @@ html, body { margin: 0; height: 100%; background: #05070a; overflow: hidden; -we
 .rn-results .hwui-btn.rn-extra { margin-top: 14px; font-size: 28px; padding: 12px; }
 .rn-results .hwui-btn.rn-again { display: inline-block; width: 63%; margin-top: 12px; font-size: 34px; padding: 14px 8px; vertical-align: middle; }
 .rn-results .hwui-btn.rn-howto { display: inline-block; width: 34%; margin: 12px 0 0 3%; font-size: 20px; padding: 18px 6px; vertical-align: middle; }
+
+/* hidden lesson pieces leave the page at once */
+.hwui .rn-word[hidden], .hwui .rn-hand[hidden], .hwui .rn-ring[hidden] { display: none; }
+.hwui .rn-word.on { animation: rn-fade-in .2s ease-out; }
+@keyframes rn-fade-in { from { opacity: 0; } to { opacity: 1; } }
