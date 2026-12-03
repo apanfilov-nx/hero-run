@@ -106,3 +106,32 @@ html, body { margin: 0; height: 100%; background: #05070a; overflow: hidden; -we
 
 .rn-results .hwui-btn.rn-extra { margin-top: 18px; font-size: 32px; }
 .rn-results .hwui-btn small { font-size: 20px; opacity: .8; }
+
+/* Tutorial: the asked button pulses, the word above it, a hand showing the gesture, the HOLD ring. */
+.hwui .rn-btn.prompt { opacity: 1; background: rgba(255,190,80,.3); border-color: #ffd84a; animation: rn-pulse .7s ease-in-out infinite; }
+@keyframes rn-pulse { 50% { transform: scale(1.15); box-shadow: 0 0 30px rgba(255,200,80,.8); } }
+.hwui .rn-word { position: absolute; transform: translateX(-50%); font-size: 54px; font-weight: 800; color: #ffd84a; -webkit-text-stroke: 2px #7a3d00;
+  text-shadow: 0 4px 0 rgba(0,0,0,.6); opacity: 0; transition: opacity .2s; pointer-events: none; white-space: nowrap; }
+.hwui .rn-word.on { opacity: 1; }
+.hwui .rn-hand { position: absolute; font-size: 64px; opacity: 0; pointer-events: none; filter: drop-shadow(0 4px 4px rgba(0,0,0,.6)); }
+.hwui .rn-hand.on { opacity: 1; }
+.hwui .rn-hand.tap { animation: rn-tap .8s ease-in-out infinite; }
+.hwui .rn-hand.press { animation: rn-press 1.2s ease-in-out infinite; }
+@keyframes rn-tap { 0%, 100% { transform: translate(0, 18px); } 40% { transform: translate(0, -6px) scale(.92); } }
+@keyframes rn-press { 0% { transform: translate(0, 18px); } 30%, 85% { transform: translate(0, -6px) scale(.9); } 100% { transform: translate(0, 18px); } }
+.hwui .rn-ring { position: absolute; pointer-events: none; opacity: 0; transform: rotate(-90deg); transition: opacity .15s; }
+.hwui .rn-ring.on { opacity: 1; }
+.hwui .rn-ring circle { fill: none; stroke-width: 8; }
+.hwui .rn-ring .back { stroke: rgba(0,0,0,.35); }
+.hwui .rn-ring .fill { stroke: #ffd84a; stroke-dasharray: 1; stroke-dashoffset: 1; stroke-linecap: round; }
+.hwui .rn-ring.full .fill { stroke: #7dff6a; }
+.rn-results .hwui-btn.rn-howto { margin-top: 12px; font-size: 24px; padding: 10px; }
+
+/* Results panel fits a 720-high landscape screen: tighter rows, RUN AGAIN and HOW TO PLAY side by side. */
+.rn-results { padding: 18px 30px 22px; }
+.rn-results h2 { font-size: 42px; margin-bottom: 8px; }
+.rn-row { font-size: 26px; padding: 3px 4px; }
+.rn-total { font-size: 34px; }
+.rn-results .hwui-btn.rn-extra { margin-top: 14px; font-size: 28px; padding: 12px; }
+.rn-results .hwui-btn.rn-again { display: inline-block; width: 63%; margin-top: 12px; font-size: 34px; padding: 14px 8px; vertical-align: middle; }
+.rn-results .hwui-btn.rn-howto { display: inline-block; width: 34%; margin: 12px 0 0 3%; font-size: 20px; padding: 18px 6px; vertical-align: middle; }
