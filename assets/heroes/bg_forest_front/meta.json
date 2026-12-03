@@ -1,0 +1,1 @@
+{"skel":"hero.skel","atlas":"hero.atlas","skin":"default","scale":1,"hide":[],"skins":["default"],"animations":[{"name":"FRONT","duration":4}],"events":[],"size":{"w":1396,"h":240},"kb":282,"spine":"4.1.20","pack":"hero.hwsk"}
