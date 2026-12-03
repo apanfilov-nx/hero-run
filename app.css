@@ -183,12 +183,6 @@ html, body { margin: 0; height: 100%; background: #05070a; overflow: hidden; -we
 .rn-tune-out { width: 100%; box-sizing: border-box; margin-bottom: 4px; background: #000; color: #cfc; border: 1px solid rgba(255,255,255,.3); font: 10px ui-monospace, monospace; user-select: text; -webkit-user-select: text; }
 .rn-tune-out[hidden] { display: none; }
 
-/* Level picker beside the results panel (provisional: all levels open). */
-.rn-levels { padding: 16px 18px 20px; text-align: center; }
-.rn-levels h3 { margin: 0 0 6px; font-size: 26px; letter-spacing: 3px; color: #ffd84a; -webkit-text-stroke: 1px #7a3d00; }
-.rn-levels .hwui-btn { position: static; display: block; width: 100%; margin-top: 12px; font-size: 24px; padding: 14px 6px; white-space: nowrap; }
-.rn-levels .hwui-btn small { font-size: 14px; opacity: .9; }
-.rn-levels .rn-locked { margin-top: 12px; padding: 12px 6px; border-radius: 14px; background: rgba(0,0,0,.35); border: 2px dashed rgba(255,255,255,.25); font-size: 22px; color: rgba(255,255,255,.6); white-space: nowrap; }
-.rn-levels .rn-locked small { display: block; margin-top: 4px; font-size: 14px; color: #ffd84a; white-space: normal; }
-.rn-levels .hwui-btn.rn-wipe { margin-top: 22px; font-size: 16px; padding: 9px 6px; opacity: .85; }
-.rn-levels .hwui-btn.rn-wipe.red { background: #b3261e; border-color: #ffb4a8; color: #fff; opacity: 1; }
+/* Start over (wipe) at the bottom of the results panel: small, asks twice. */
+.rn-results .hwui-btn.rn-wipe { display: block; width: 46%; margin: 12px auto 0; font-size: 15px; padding: 7px 6px; opacity: .8; }
+.rn-results .hwui-btn.rn-wipe.red { background: #b3261e; border-color: #ffb4a8; color: #fff; opacity: 1; }
