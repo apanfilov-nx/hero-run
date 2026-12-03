@@ -262,5 +262,5 @@ html, body { margin: 0; height: 100%; background: #05070a; overflow: hidden; -we
 /* The Hero Wars gold icon inside texts (spin tokens). */
 .rn-gold { display: inline-block; width: 1.1em; height: 1.1em; vertical-align: -0.2em; background: url(games/runner/assets/fx/gold.webp) center / contain no-repeat; }
 .rn-reels b .rn-gold { width: 110px; height: 110px; vertical-align: middle; }
-.hwui .rn-dim { position: absolute; left: calc(0px - var(--pad-side)); top: calc(0px - var(--pad-top)); background: radial-gradient(ellipse at 50% 45%, rgba(8,3,6,.35), rgba(8,3,6,.78)); opacity: 0; transition: opacity .7s ease-in .25s; pointer-events: none; }
+.hwui .rn-dim { position: absolute; left: calc(0px - var(--pad-side)); top: calc(0px - var(--pad-top)); background: radial-gradient(ellipse at 50% 45%, rgba(8,3,6,.35), rgba(8,3,6,.78)); opacity: 0; transition: opacity .5s ease-out; pointer-events: none; }
 .hwui .rn-dim.on { opacity: 1; }
