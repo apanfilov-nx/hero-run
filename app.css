@@ -157,3 +157,28 @@ html, body { margin: 0; height: 100%; background: #05070a; overflow: hidden; -we
 .hwui .rn-edge.on { animation: rn-edge .22s ease-out; }
 @keyframes rn-edge { from { opacity: .55; } to { opacity: 0; } }
 .hwui .rn-half.glow.steady { animation: none; }
+
+/* Tuning panel (tune.js, ?tune=1 only). Real screen px on the page itself, not the scaled game UI. */
+.rn-tune-toggle { position: fixed; z-index: 60; left: 50%; bottom: max(6px, env(safe-area-inset-bottom)); transform: translateX(-50%); width: 46px; height: 46px;
+  border-radius: 50%; border: 2px solid rgba(255,230,190,.6); background: rgba(20,8,6,.7); color: #fff; font-size: 24px; line-height: 1; padding: 0; touch-action: manipulation; }
+.rn-tune-toggle.changed { border-color: #ffd84a; box-shadow: 0 0 10px rgba(255,200,80,.8); }
+.rn-tune-toggle[hidden] { display: none; }
+.rn-tune { position: fixed; z-index: 60; top: 0; bottom: 0; right: 0; width: min(290px, 36vw);   /* on the right: the hero runs at the left edge */ display: none; overflow-y: auto; -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain; touch-action: pan-y; box-sizing: border-box; padding: 0 calc(10px + env(safe-area-inset-right)) 14px 10px;
+  background: rgba(14,6,5,.8); border-left: 1px solid rgba(255,230,190,.3); color: #fff; font: 13px/1.2 system-ui, sans-serif; user-select: none; -webkit-user-select: none; }
+.rn-tune.open { display: block; }
+.rn-tune-head { position: sticky; top: 0; z-index: 1; display: flex; gap: 6px; align-items: center; padding: 8px 0; background: rgba(14,6,5,.96); }
+.rn-tune-head b { flex: 1; letter-spacing: 2px; color: #ffd84a; }
+.rn-tune button { min-width: 38px; height: 34px; border-radius: 8px; border: 1px solid rgba(255,230,190,.45); background: rgba(255,255,255,.1); color: #fff; font: 600 14px system-ui, sans-serif; padding: 0 10px; touch-action: manipulation; }
+.rn-tune button:active { background: rgba(255,200,80,.4); }
+.rn-tune h4 { margin: 10px 0 2px; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #ffb347; font-weight: 600; }
+.rn-tune-row { padding: 5px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+.rn-tune-top { display: flex; align-items: baseline; gap: 6px; }
+.rn-tune-top small { flex: 1; opacity: .5; font-size: 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rn-tune-top b { font: 600 13px ui-monospace, monospace; white-space: nowrap; }
+.rn-tune-row.changed .rn-tune-top b { color: #ffd84a; }
+.rn-tune-line { display: flex; align-items: center; gap: 6px; margin-top: 3px; }
+.rn-tune-line input { flex: 1; min-width: 0; height: 30px; margin: 0; accent-color: #ffb347; touch-action: pan-x; }
+.rn-tune-line button { padding: 0; font-size: 18px; }
+.rn-tune-out { width: 100%; box-sizing: border-box; margin-bottom: 4px; background: #000; color: #cfc; border: 1px solid rgba(255,255,255,.3); font: 10px ui-monospace, monospace; user-select: text; -webkit-user-select: text; }
+.rn-tune-out[hidden] { display: none; }
