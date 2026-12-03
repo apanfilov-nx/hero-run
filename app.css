@@ -190,3 +190,5 @@ html, body { margin: 0; height: 100%; background: #05070a; overflow: hidden; -we
 .rn-levels .hwui-btn small { font-size: 14px; opacity: .9; }
 .rn-levels .rn-locked { margin-top: 12px; padding: 12px 6px; border-radius: 14px; background: rgba(0,0,0,.35); border: 2px dashed rgba(255,255,255,.25); font-size: 22px; color: rgba(255,255,255,.6); white-space: nowrap; }
 .rn-levels .rn-locked small { display: block; margin-top: 4px; font-size: 14px; color: #ffd84a; white-space: normal; }
+.rn-levels .hwui-btn.rn-wipe { margin-top: 22px; font-size: 16px; padding: 9px 6px; opacity: .85; }
+.rn-levels .hwui-btn.rn-wipe.red { background: #b3261e; border-color: #ffb4a8; color: #fff; opacity: 1; }
