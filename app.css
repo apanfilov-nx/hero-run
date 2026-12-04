@@ -370,3 +370,4 @@ html, body { margin: 0; height: 100%; background: #05070a; overflow: hidden; -we
 .rn-items { position: absolute; display: flex; justify-content: center; gap: 16px; z-index: 5; }
 .rn-items .hwui-btn { position: static; font-size: 22px; padding: 10px 20px; white-space: nowrap; }
 .rn-sp-foot .rn-ad small { font-size: 14px; opacity: .8; }
+.rn-mr i u { text-decoration: none; transition: opacity .2s; }
