@@ -454,7 +454,7 @@ html:not(.rn-ready) body::before { content: 'LOADING…'; position: fixed; inset
   -webkit-mask-image: radial-gradient(circle, #000 12%, transparent 60%); mask-image: radial-gradient(circle, #000 12%, transparent 60%); }
 .rn-offer .rn-o-rays.b { animation-duration: 40s; animation-direction: reverse; opacity: .6; background: repeating-conic-gradient(rgba(255,120,60,.18) 0 4deg, transparent 4deg 22deg); }
 @keyframes rn-o-spin { to { transform: rotate(360deg); } }
-.rn-offer .rn-o-box { position: relative; width: 1080px; text-align: center; animation: rn-o-pop .6s cubic-bezier(.2,1.5,.4,1); }
+.rn-offer .rn-o-box { position: relative; width: 1080px; text-align: center; transform-origin: 50% 50%; animation: rn-o-pop .6s cubic-bezier(.2,1.5,.4,1); }
 @keyframes rn-o-pop { from { transform: scale(.4) translateY(80px); opacity: 0; } }
 .rn-offer .rn-o-logo { display: block; width: 330px; height: 294px; background: url(games/runner/assets/ui/hw_logo.webp) center / contain no-repeat; margin: -40px auto -18px; filter: drop-shadow(0 10px 20px rgba(0,0,0,.6)) drop-shadow(0 0 30px rgba(255,190,80,.5));
   animation: rn-o-float 2.6s ease-in-out infinite; }
@@ -545,7 +545,7 @@ html:not(.rn-ready) body::before { content: 'LOADING…'; position: fixed; inset
    mask (a still vignette over it fades the edges), half the confetti, no filters on what moves; the same on the spin
    and the level-up screens. */
 .rn-offer .rn-o-rays { width: 1300px; height: 1300px; margin: -650px 0 0 -650px; -webkit-mask-image: none; mask-image: none; opacity: .85; will-change: transform; }
-.rn-offer .rn-o-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 50% 40%, rgba(40,10,6,.5) 18%, rgba(10,4,20,.7) 45%, rgba(10,4,20,.96) 70%); }
+.rn-offer .rn-o-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 50% 40%, rgba(40,10,6,.78) 18%, rgba(10,4,20,.88) 45%, rgba(10,4,20,.97) 70%); }   /* 05.12: the screen behind it no longer shows through */
 .rn-offer .rn-o-logo { filter: none; }
 .rn-offer .rn-o-go { filter: none; box-shadow: inset 0 0 0 2px var(--rim), inset 0 3px 0 1px rgba(255,255,255,.22), 0 6px 0 var(--lip), 0 0 26px rgba(140,255,90,.65); }
 .rn-offer .rn-o-go::after { display: none; }
