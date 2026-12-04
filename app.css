@@ -538,3 +538,20 @@ html:not(.rn-ready) body::before { content: 'LOADING…'; position: fixed; inset
 .hwui .hwui-btn.pulse { filter: drop-shadow(0 0 10px rgba(140,255,90,.45)); }
 .hwui .hwui-btn[disabled] { filter: grayscale(1) brightness(.75); }
 .rn-offer .rn-o-go { border-radius: 22px; filter: drop-shadow(0 0 22px rgba(140,255,90,.7)); }
+
+/* 04.12, the person: "the Play Hero Wars window appeared, vanished at once and threw me to the home screen". Nothing in
+   the code closes it by itself; most likely the phone's browser ran out of graphics memory and reloaded the page: two
+   rotating 2400 px layers with masks, filters on animated pieces. Lighter now: one rotating layer of 1300 px without a
+   mask (a still vignette over it fades the edges), half the confetti, no filters on what moves; the same on the spin
+   and the level-up screens. */
+.rn-offer .rn-o-rays { width: 1300px; height: 1300px; margin: -650px 0 0 -650px; -webkit-mask-image: none; mask-image: none; opacity: .85; will-change: transform; }
+.rn-offer .rn-o-vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 50% 40%, rgba(40,10,6,.5) 18%, rgba(10,4,20,.7) 45%, rgba(10,4,20,.96) 70%); }
+.rn-offer .rn-o-logo { filter: none; }
+.rn-offer .rn-o-go { filter: none; box-shadow: inset 0 0 0 2px var(--rim), inset 0 3px 0 1px rgba(255,255,255,.22), 0 6px 0 var(--lip), 0 0 26px rgba(140,255,90,.65); }
+.rn-offer .rn-o-go::after { display: none; }
+.rn-spin .rn-shade::after, .rn-levelup .rn-shade::after { width: 1300px; height: 1300px; margin: -650px 0 0 -650px; -webkit-mask-image: none; mask-image: none; opacity: .7;
+  background: repeating-conic-gradient(rgba(255,214,120,.14) 0 6deg, transparent 6deg 18deg); }
+.rn-spin .rn-shade, .rn-levelup .rn-shade { overflow: hidden; }
+.rn-spin .rn-shade::before, .rn-levelup .rn-shade::before { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: radial-gradient(circle at 45% 50%, transparent 20%, rgba(8,4,8,.85) 65%); }
+.rn-reels.win::after { mix-blend-mode: normal; opacity: .55; }
+.rn-reels { filter: none; box-shadow: 0 14px 22px rgba(0,0,0,.6); }
