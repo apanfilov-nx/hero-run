@@ -408,13 +408,9 @@ html:not(.rn-ready) body::before { content: 'LOADING…'; position: fixed; inset
 /* ======== 04.12: the interface on the sprites of the Hero Wars Alliance client (assets/ui; the person: "stylish and
    beautiful"). Buttons: the client's square buttons (SquareButton*, nine-sliced at 30 px); windows: the client's gold
    frame (mainframeSep, sliced at 64) over a dark gradient; rows and plates: PopupBG / cutePanel (sliced at 12). ======== */
-.hwui .hwui-btn { border: 0; border-radius: 0; background: none; box-shadow: none; filter: drop-shadow(0 6px 8px rgba(0,0,0,.45));
-  border-image: url(games/runner/assets/ui/btn_green.webp) 30 fill / 24px stretch; color: #fff; font-weight: 600;
+.hwui .hwui-btn { border: 0; border-radius: 0; background: none; box-shadow: none;
+  color: #fff; font-weight: 600;
   text-shadow: 0 2px 0 rgba(0,0,0,.55), 0 0 6px rgba(0,0,0,.35); letter-spacing: .5px; }
-.hwui .hwui-btn.green { border-image-source: url(games/runner/assets/ui/btn_green.webp); }
-.hwui .hwui-btn.blue { border-image-source: url(games/runner/assets/ui/btn_blue.webp); }
-.hwui .hwui-btn.gray { border-image-source: url(games/runner/assets/ui/btn_brown.webp); }
-.hwui .hwui-btn.red { border-image: url(games/runner/assets/ui/btn_red.webp) 30 fill / 24px stretch; }
 .hwui .hwui-btn:active { transform: translateY(3px) scale(.98); box-shadow: none; filter: drop-shadow(0 2px 3px rgba(0,0,0,.45)) brightness(.95); }
 .hwui .hwui-btn[disabled] { filter: grayscale(1) brightness(.75); }
 .hwui .hwui-btn.pulse { filter: drop-shadow(0 6px 8px rgba(0,0,0,.45)) drop-shadow(0 0 10px rgba(140,255,90,.45)); }
@@ -527,3 +523,15 @@ html:not(.rn-ready) body::before { content: 'LOADING…'; position: fixed; inset
 .rn-lu .rn-rank { display: table; margin: 6px auto 0; }
 .rn-lu .rn-reward { display: flex; width: fit-content; margin: 14px auto 0; }
 .rn-levelup .rn-shade::after { background: repeating-conic-gradient(rgba(255,214,120,.17) 0 6deg, transparent 6deg 16deg); }
+
+/* 04.12, the person: "the framed buttons look awkward, we have more modern ones": the design system's flat buttons
+   (icon_button_background_*_S: primary action green, purchase blue, secondary brown, gray, attention red; sliced at 32). */
+.hwui .hwui-btn { border-image: url(games/runner/assets/ui/btn2_green.webp) 32 fill / 22px stretch; filter: drop-shadow(0 4px 5px rgba(0,0,0,.35)); }
+.hwui .hwui-btn.green { border-image-source: url(games/runner/assets/ui/btn2_green.webp); }
+.hwui .hwui-btn.blue { border-image-source: url(games/runner/assets/ui/btn2_blue.webp); }
+.hwui .hwui-btn.gray { border-image: url(games/runner/assets/ui/btn2_brown.webp) 32 fill / 22px stretch; }
+.hwui .hwui-btn.red { border-image: url(games/runner/assets/ui/btn2_red.webp) 28 25 25 24 fill / 22px stretch; }
+.hwui .hwui-btn:active { filter: drop-shadow(0 1px 2px rgba(0,0,0,.35)) brightness(.95); }
+.hwui .hwui-btn.pulse { filter: drop-shadow(0 4px 5px rgba(0,0,0,.35)) drop-shadow(0 0 10px rgba(140,255,90,.5)); }
+.rn-tcol .rn-trow .hwui-btn { border-image-width: 16px; }
+.rn-offer .rn-o-go { filter: drop-shadow(0 6px 8px rgba(0,0,0,.45)) drop-shadow(0 0 22px rgba(140,255,90,.7)); border-image-width: 30px; }
