@@ -386,3 +386,17 @@ html, body { margin: 0; height: 100%; background: #05070a; overflow: hidden; -we
 .rn-phone.ios span, .rn-phone.android span { font-size: 25px; }
 .rn-phone.ios b, .rn-phone.android b { font-size: 25px; }
 .rn-phone.ios .hwui-btn, .rn-phone.android .hwui-btn { font-size: 24px; padding: 10px 18px; }
+
+/* 04.12: the install page (the QR code opens it): over everything, readable with the phone held upright */
+.rn-install { position: fixed; inset: 0; z-index: 60; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 12px; box-sizing: border-box; padding: 24px 22px; overflow: auto;
+  background: radial-gradient(circle at 50% 20%, #3a1408, #0b0504 75%); color: #fff; font-family: system-ui, sans-serif; text-align: center; }
+.rn-install img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 6px 24px rgba(0,0,0,.6); }
+.rn-install h1 { margin: 4px 0 0; font-size: 30px; letter-spacing: 4px; color: #ffd84a; }
+.rn-install p { margin: 0; max-width: 420px; font-size: 17px; line-height: 1.35; opacity: .9; }
+.rn-install small { font-size: 14px; opacity: .6; }
+.rn-install ol { margin: 6px 0; padding: 0 0 0 26px; max-width: 420px; text-align: left; font-size: 19px; line-height: 1.5; }
+.rn-install li { margin: 6px 0; }
+.rn-install b { color: #ffd84a; }
+.rn-install i { font-style: normal; display: inline-block; min-width: 26px; padding: 0 4px; border-radius: 6px; background: rgba(255,255,255,.16); text-align: center; }
+.rn-install button { border: 0; border-radius: 14px; padding: 14px 26px; font: 700 19px system-ui, sans-serif; color: #fff; background: rgba(255,255,255,.14); }
+.rn-install .rn-i-go { background: #3aa53a; font-size: 22px; padding: 16px 44px; }
