@@ -486,3 +486,44 @@ html:not(.rn-ready) body::before { content: 'LOADING…'; position: fixed; inset
 @keyframes rn-o-fall { to { transform: translate(var(--dx), 900px) rotate(var(--rot)); } }
 .rn-offer .rn-o-spark { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: #fff6c8; box-shadow: 0 0 12px 4px rgba(255,220,120,.9); animation: rn-o-tw 1.6s ease-in-out infinite; }
 @keyframes rn-o-tw { 50% { transform: scale(.2); opacity: .2; } }
+
+/* ======== 04.12: the spin and the level-up screens on the client's sprites, festive ======== */
+/* rays and the client's glow behind the reels / behind the star */
+.rn-spin .rn-shade::after, .rn-levelup .rn-shade::after { content: ''; position: absolute; left: 50%; top: 50%; width: 2200px; height: 2200px; margin: -1100px 0 0 -1100px; border-radius: 50%;
+  background: repeating-conic-gradient(rgba(255,214,120,.16) 0 6deg, transparent 6deg 18deg); animation: rn-o-spin 40s linear infinite;
+  -webkit-mask-image: radial-gradient(circle, #000 8%, transparent 55%); mask-image: radial-gradient(circle, #000 8%, transparent 55%); pointer-events: none; }
+.rn-spin .rn-shade::after { left: 39%; top: 52%; }
+.rn-levelup .rn-shade::after { top: 37%; background: repeating-conic-gradient(rgba(255,214,120,.3) 0 6deg, transparent 6deg 16deg); animation-duration: 24s; }
+/* the slot machine: the reels in the client's gold frame, each reel a lit window */
+.rn-reels { left: 52px; top: 186px; width: 886px; padding: 16px; box-sizing: border-box; border: 3px solid transparent;
+  background: linear-gradient(#3a2418, #1c100a) padding-box; border-image: url(games/runner/assets/ui/frame.webp) 64 / 34px / 9px stretch; filter: drop-shadow(0 14px 22px rgba(0,0,0,.6)); }
+.rn-reels b { border: 5px solid #c08a2c; border-radius: 16px; background: linear-gradient(#fffdf6 0%, #f3ecdc 48%, #d6ccb6 100%);
+  box-shadow: inset 0 30px 26px rgba(0,0,0,.32), inset 0 -30px 26px rgba(0,0,0,.28), 0 0 0 3px #5a3612; }
+.rn-reels.win b { border-color: #ffe07a; box-shadow: inset 0 26px 24px rgba(0,0,0,.2), inset 0 -26px 24px rgba(0,0,0,.18), 0 0 0 3px #7a4a10, 0 0 30px rgba(255,220,100,.95); }
+.rn-reels.win::after { content: ''; position: absolute; left: 50%; top: 50%; width: 700px; height: 700px; margin: -350px 0 0 -350px; pointer-events: none;
+  background: url(games/runner/assets/ui/beams.webp) center / contain no-repeat; mix-blend-mode: screen; opacity: .8; animation: rn-o-spin 8s linear infinite; z-index: -1; }
+/* the lever: the client's round red button as its knob */
+.rn-lever b { left: 20px; width: 90px; height: 90px; top: -8px; border-radius: 0; box-shadow: none; background: url(games/runner/assets/ui/knob.webp) center / contain no-repeat; filter: drop-shadow(0 6px 6px rgba(0,0,0,.5)); }
+.rn-lever i { background: linear-gradient(90deg, #f0d48a, #a8782a 55%, #6a4410); box-shadow: 0 0 0 2px #4a2c08; }
+.rn-lever::after { content: ''; position: absolute; left: 33px; bottom: -14px; width: 64px; height: 26px; border-radius: 50%; background: radial-gradient(#c08a2c, #5a3612); box-shadow: 0 4px 8px rgba(0,0,0,.5); }
+.rn-sp-head b { font-family: "Lilita One", "Kanit", sans-serif; font-weight: 400; }
+.rn-sp-head.win { box-shadow: 0 0 44px rgba(255,216,74,.85); }
+.rn-sp-foot .rn-won span { border: 0; border-radius: 0; background: none; border-image: url(games/runner/assets/ui/plate_warm.webp) 12 fill / 10px stretch; padding: 5px 12px; }
+.hwui-panel.rn-legend { z-index: 4; }
+/* level up: the client's red ribbon under the title, its glow behind the star, a plate under the reward, the victory ornament */
+.rn-lu h2 { display: inline-block; margin-top: 30px; padding: 14px 120px 20px; font-size: 76px; color: #ffe07a; -webkit-text-stroke: 3px #5a1406;
+  border-image: url(games/runner/assets/ui/ribbon.webp) 0 84 fill / 0 84px stretch; filter: drop-shadow(0 10px 14px rgba(0,0,0,.55)); text-shadow: 0 5px 0 rgba(90,10,0,.6); }
+.rn-bigstar { width: 300px; height: 280px; margin-top: 6px; }
+.rn-bigstar::after { content: ''; position: absolute; left: 50%; top: 50%; width: 620px; height: 620px; margin: -310px 0 0 -310px; z-index: -1; pointer-events: none;
+  background: url(games/runner/assets/ui/beams.webp) center / contain no-repeat; animation: rn-o-spin 14s linear infinite; }
+.rn-lu .rn-rank { display: inline-block; margin-top: 4px; padding: 6px 34px; font: 400 40px "Lilita One", "Kanit", sans-serif; letter-spacing: 3px; color: #fff;
+  border-image: url(games/runner/assets/ui/plate.webp) 12 fill / 12px stretch; }
+.rn-lu .rn-reward { display: inline-flex; align-items: center; gap: 4px; margin: 18px auto 0; padding: 8px 30px; border-image: url(games/runner/assets/ui/plate_warm.webp) 12 fill / 12px stretch; }
+.rn-lu .rn-reward b { font-family: "Lilita One", "Kanit", sans-serif; font-weight: 400; text-shadow: 0 3px 0 rgba(0,0,0,.5); }
+.rn-lu::after { content: ''; position: absolute; left: 50%; bottom: -20px; width: 900px; height: 354px; margin-left: -450px; pointer-events: none; z-index: -1; opacity: .55;
+  background: url(games/runner/assets/ui/victory_decor.webp) center bottom / contain no-repeat; }
+.rn-lu .hwui-btn.rn-next { font-family: "Lilita One", "Kanit", sans-serif; font-weight: 400; }
+.rn-lu, .rn-bigstar { isolation: isolate; }
+.rn-lu .rn-rank { display: table; margin: 6px auto 0; }
+.rn-lu .rn-reward { display: flex; width: fit-content; margin: 14px auto 0; }
+.rn-levelup .rn-shade::after { background: repeating-conic-gradient(rgba(255,214,120,.17) 0 6deg, transparent 6deg 16deg); }
