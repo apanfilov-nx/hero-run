@@ -208,9 +208,11 @@ html, body { margin: 0; height: 100%; background: #05070a; overflow: hidden; -we
 /* A hero's portrait (a still of the hero in the game). */
 .rn-face { position: relative; display: inline-block; flex: none; width: 64px; height: 64px; border-radius: 14px; background: #2a3a66 center / cover no-repeat; border: 2px solid rgba(255,224,138,.85); font-style: normal; box-sizing: border-box; }
 .rn-face.f-galahad { background-image: url(games/runner/assets/portraits/galahad.webp); }
-.rn-face.f-keira { background-image: url(games/runner/assets/portraits/keira.webp); }
-.rn-face.f-aurora { background-image: url(games/runner/assets/portraits/aurora.webp); }
-.rn-face.f-dante { background-image: url(games/runner/assets/portraits/dante.webp); }
+.rn-face.f-thea { background-image: url(games/runner/assets/portraits/thea.webp); }
+.rn-face.f-markus { background-image: url(games/runner/assets/portraits/markus.webp); }
+.rn-face.f-eva { background-image: url(games/runner/assets/portraits/eva.webp); }
+.rn-face.f-artemis { background-image: url(games/runner/assets/portraits/artemis.webp); }
+.rn-face.f-peach { background-image: url(games/runner/assets/portraits/peach.webp); }
 .rn-face.f-yasmine { background-image: url(games/runner/assets/portraits/yasmine.webp); }
 .rn-face u { position: absolute; right: -8px; bottom: -8px; width: 34px; height: 34px; border-radius: 50%; background: #2e9a2c; border: 2px solid #fff; text-decoration: none; font-size: 22px; line-height: 31px; text-align: center; color: #fff; }
 
