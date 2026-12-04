@@ -365,3 +365,8 @@ html, body { margin: 0; height: 100%; background: #05070a; overflow: hidden; -we
 .hwui .rn-pick { position: absolute; left: 0; top: 0; width: 92px; height: 92px; border-radius: 50%; text-align: center; font-size: 54px; line-height: 90px; pointer-events: none;
   background: radial-gradient(circle at 35% 30%, rgba(255,255,255,.55), rgba(120,190,255,.35) 55%, rgba(60,120,220,.25)); border: 3px solid rgba(255,255,255,.75); box-shadow: 0 0 26px rgba(140,200,255,.9); box-sizing: border-box; will-change: transform; }
 .rn-counts .rn-fx { padding: 0 10px; border-radius: 14px; background: rgba(60,120,220,.45); border: 1px solid rgba(190,225,255,.7); font-size: 22px; line-height: 30px; }
+
+/* 04.12: the items in stock at the start of a run; the spin's ad button */
+.rn-items { position: absolute; display: flex; justify-content: center; gap: 16px; z-index: 5; }
+.rn-items .hwui-btn { position: static; font-size: 22px; padding: 10px 20px; white-space: nowrap; }
+.rn-sp-foot .rn-ad small { font-size: 14px; opacity: .8; }
