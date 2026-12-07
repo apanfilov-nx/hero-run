@@ -1,0 +1,192 @@
+{
+ "slug": "runner",
+ "publish": {
+  "dir": "C:/repositories/inferno-run-pages",
+  "repo": "apanfilov-nx/hero-run",
+  "url": "https://apanfilov-nx.github.io/hero-run/",
+  "viewOnly": {
+   "config.js": {
+    "from": "export const CONFIG = {",
+    "to": "\n};"
+   }
+  }
+ },
+ "heroes": {
+  "archdemon": {
+   "keep": [
+    "IDLE",
+    "RUN"
+   ]
+  },
+  "artemis": {
+   "keep": [
+    "IDLE",
+    "RUN",
+    "DEATH",
+    "ATTACK",
+    "STRAFE",
+    "JUMP_START",
+    "JUMP_FLY",
+    "JUMP_LAND",
+    "DASH"
+   ],
+   "extra": [
+    "anim/artemis/anim_jump.json",
+    "anim/artemis/anim_dash.json"
+   ]
+  },
+  "chicken": {
+   "keep": [
+    "IDLE"
+   ]
+  },
+  "demon_tank": {
+   "keep": [
+    "IDLE",
+    "RUN",
+    "DEATH"
+   ]
+  },
+  "eva": {
+   "keep": [
+    "IDLE",
+    "RUN",
+    "DEATH",
+    "ATTACK",
+    "STRAFE",
+    "JUMP_START",
+    "JUMP_FLY",
+    "JUMP_LAND",
+    "DASH"
+   ],
+   "extra": [
+    "anim/eva/anim_run.json",
+    "anim/eva/anim_jump.json",
+    "anim/eva/anim_dash.json"
+   ]
+  },
+  "galahad": {
+   "keep": [
+    "IDLE",
+    "RUN",
+    "DEATH",
+    "ATTACK",
+    "SKILL1",
+    "SKILL1_LOOP",
+    "SKILL1_END",
+    "JUMP_START",
+    "JUMP_FLY",
+    "JUMP_LAND",
+    "DASH"
+   ],
+   "extra": [
+    "anim/galahad/anim_jump.json",
+    "anim/galahad/anim_dash.json"
+   ]
+  },
+  "hedgehog": {
+   "keep": [
+    "IDLE"
+   ]
+  },
+  "hub_sheep": {
+   "keep": [
+    "IDLE_1",
+    "IDLE_2",
+    "IDLE_3",
+    "IDLE_4",
+    "RUN"
+   ]
+  },
+  "markus": {
+   "keep": [
+    "IDLE",
+    "RUN",
+    "DEATH",
+    "ATTACK",
+    "STRAFE",
+    "JUMP_START",
+    "JUMP_FLY",
+    "JUMP_LAND",
+    "DASH"
+   ],
+   "extra": [
+    "anim/markus/anim_run.json",
+    "anim/markus/anim_jump.json",
+    "anim/markus/anim_dash.json"
+   ]
+  },
+  "ork_melee": {
+   "keep": [
+    "IDLE",
+    "RUN",
+    "DEATH"
+   ]
+  },
+  "peach": {
+   "keep": [
+    "IDLE",
+    "RUN",
+    "DEATH",
+    "ATTACK",
+    "STRAFE",
+    "JUMP_START",
+    "JUMP_FLY",
+    "JUMP_LAND",
+    "DASH"
+   ],
+   "extra": [
+    "anim/peach/anim_run.json",
+    "anim/peach/anim_jump.json",
+    "anim/peach/anim_dash.json"
+   ]
+  },
+  "thea": {
+   "keep": [
+    "IDLE",
+    "RUN",
+    "DEATH",
+    "ATTACK",
+    "STRAFE",
+    "JUMP_START",
+    "JUMP_FLY",
+    "JUMP_LAND",
+    "DASH"
+   ],
+   "extra": [
+    "anim/thea/anim_run.json",
+    "anim/thea/anim_jump.json",
+    "anim/thea/anim_dash.json"
+   ]
+  },
+  "troll": {
+   "keep": [
+    "IDLE",
+    "RUN"
+   ]
+  },
+  "undead_leech": {
+   "keep": [
+    "IDLE",
+    "RUN",
+    "DEATH"
+   ]
+  },
+  "yasmine": {
+   "keep": [
+    "IDLE",
+    "RUN",
+    "DEATH",
+    "ATTACK",
+    "JUMP_START",
+    "JUMP_FLY",
+    "JUMP_LAND",
+    "DASH"
+   ],
+   "extra": [
+    "anim/yasmine/anim_jump.json",
+    "anim/yasmine/anim_dash.json"
+   ]
+  }
+ }
+}
